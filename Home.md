@@ -1,1 +1,2 @@
-Welcome to the MohismLab.
+Welcome to the MohismLab wiki!
+
