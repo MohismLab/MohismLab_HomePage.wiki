@@ -9,7 +9,7 @@ For more information: https://github.com/MohismLab/how_to_use_isaac_sim
 
 ## Step 1: Setup docker environment 
 
-Ideally, you should use a [Dockerfile] to manage the environment. A Dockerfile automates the setup of consistent, reproducible environments, reducing errors from manual configuration. It ensures applications run identically across development, testing, and production. Additionally, it allows version control of configurations, enabling better infrastructure management.
+Ideally, you should use a [Dockerfile](https://github.com/MohismLab/MohismLab_HomePage/tree/main/isaac_sim) to manage the environment. A Dockerfile automates the setup of consistent, reproducible environments, reducing errors from manual configuration. It ensures applications run identically across development, testing, and production. Additionally, it allows version control of configurations, enabling better infrastructure management.
 
 Simply run the following command in the directory containing the Dockerfile:
 ```bash
