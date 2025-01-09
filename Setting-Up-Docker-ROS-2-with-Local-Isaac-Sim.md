@@ -1,6 +1,8 @@
-This tutorial will guide you through the steps to set up Docker ROS 2 to work with local Isaac Sim.
+author: Shiyuan Yang
+This tutorial will guide you through the steps to set up Docker ROS 2 to work with local Isaac Sim.  
+It only tested on docker terminal version, using docker desktop may need additional configurations
 
-For more information: https://github.com/MohismLab/how_to_use_isaac_sim
+For more information: https://github.com/YangSY0628/how_to_use_isaac_sim
 
 ## Prerequisites
 
