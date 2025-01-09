@@ -52,4 +52,4 @@ export FASTRTPS_DEFAULT_PROFILES_FILE=/home/robot_repo/humble_ws/fastdds.xml
 
 ## Step 4: Launch Isaac Sim with ROS 2 Support
 When launching Isaac Sim from the NVIDIA Omniverse Launcher, set `export RMW_IMPLEMENTATION=rmw_fastrtps_cpp` under "Extra Args" to ensure it uses the correct ROS 2 configuration.
-![image](https://github.com/MohismLab/how_to_use_isaac_sim/blob/main/images/Screenshot%20from%202024-12-03%2016-53-35.png)
+![image](https://github.com/MohismLab/MohismLab_HomePage/blob/main/isaac_sim/images/Screenshot%20from%202024-12-03%2016-53-35.png)
