@@ -17,7 +17,7 @@ Ideally, you should use a [Dockerfile](https://github.com/MohismLab/MohismLab_Ho
 
 Simply run the following command in the directory containing the Dockerfile:
 ```bash
-docker build -t my-python-app .
+docker build -t <YOUR_IMAGENAME> .
 ```
 If you are at the very beginning without a Dockerfilepull,you start with `FROM osrf/ros:humble-desktop-full` to build one.
 
